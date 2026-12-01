@@ -1,17 +1,13 @@
 {
-  "generated_at": "2026-11-29T20:44:01+00:00",
-  "generated_date_display": "2026.11.29",
+  "generated_at": "2026-12-01T02:45:59+00:00",
+  "generated_date_display": "2026.12.01",
   "threats_tracked": 94,
   "terminal": {
-    "header_date": "2026.11.29",
+    "header_date": "2026.12.01",
     "lines": [
       {
         "level": "CRIT",
-        "text": "7 critical CVEs published"
-      },
-      {
-        "level": "WARN",
-        "text": "20 high-severity advisories"
+        "text": "2 critical CVEs published"
       },
       {
         "level": "INFO",
@@ -19,7 +15,7 @@
       },
       {
         "level": "INFO",
-        "text": "KEV catalog size: 1808"
+        "text": "KEV catalog size: 1810"
       }
     ]
   },
@@ -36,14 +32,14 @@
       "num": "02",
       "title": "06:00 Daily Brief",
       "description": "One email. Five minutes. Read with your evening coffee — be ahead of tomorrow. Plain text. No tracking pixels. No marketing.",
-      "today_metric": "Brief sent: 2026.11.29"
+      "today_metric": "Brief sent: 2026.12.01"
     },
     {
       "id": "playbooks",
       "num": "03",
       "title": "Defensive Playbooks",
       "description": "Weekly deep-dives on detection engineering, incident response, and hardening guides — written for practitioners, by practitioners.",
-      "today_metric": "7 critical-severity playbooks queued"
+      "today_metric": "2 critical-severity playbooks queued"
     },
     {
       "id": "post_mortems",
@@ -69,6 +65,24 @@
   ],
   "briefings": [
     {
+      "id": "CVE-2026-125160",
+      "tag": "CRITICAL",
+      "tag_class": "crit",
+      "date": "2026.11.30",
+      "title": "CVE-2026-125160: TYPO3 TYPO3 CMS actively exploited",
+      "excerpt": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of…",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160"
+    },
+    {
+      "id": "CVE-2026-61500",
+      "tag": "CRITICAL",
+      "tag_class": "crit",
+      "date": "2026.11.30",
+      "title": "CVE-2026-61500: Rejetto HTTP File Server (HFS) actively exploited",
+      "excerpt": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from…",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
+    },
+    {
       "id": "CVE-2026-120705",
       "tag": "CRITICAL",
       "tag_class": "crit",
@@ -78,49 +92,22 @@
       "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
     },
     {
-      "id": "CVE-2026-129243",
+      "id": "CVE-2026-138361",
       "tag": "CRITICAL",
       "tag_class": "crit",
-      "date": "2026.11.27",
-      "title": "CVE-2026-129243: OSGeo GeoServer actively exploited",
-      "excerpt": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a…",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243"
+      "date": "2026.11.30",
+      "title": "CVE-2026-138361 — CRITICAL (CVSS 10.0)",
+      "excerpt": "A security vulnerability has been detected in D-Link R18 1.20.B01. This issue affects the function is_session_valid of the file /bin/httpd of the component DHMAPI. The manipulation of the argument API-AUTH leads to stack-based buffer…",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138361"
     },
     {
-      "id": "CVE-2026-136716",
+      "id": "CVE-2026-138362",
       "tag": "CRITICAL",
       "tag_class": "crit",
-      "date": "2026.11.27",
-      "title": "CVE-2026-136716: Drupal Core actively exploited",
-      "excerpt": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of…",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
-    },
-    {
-      "id": "CVE-2026-138082",
-      "tag": "CRITICAL",
-      "tag_class": "crit",
-      "date": "2026.11.28",
-      "title": "CVE-2026-138082 — CRITICAL (CVSS 10.0)",
-      "excerpt": "A vulnerability has been found in Tenda AC10U 15.03.06.48_multi_TDE01. This vulnerability affects the function ate_ifconfig_set of the file /bin/httpd of the component ATE Service. Such manipulation leads to os command injection. The…",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138082"
-    },
-    {
-      "id": "CVE-2026-138090",
-      "tag": "CRITICAL",
-      "tag_class": "crit",
-      "date": "2026.11.28",
-      "title": "CVE-2026-138090 — CRITICAL (CVSS 10.0)",
-      "excerpt": "A vulnerability was determined in Tenda AC10U 15.03.06.48. Affected by this issue is the function ate_ifconfig_set of the file /bin/httpd of the component ATE Service. Executing a manipulation can lead to os command injection. The attack…",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138090"
-    },
-    {
-      "id": "CVE-2026-138091",
-      "tag": "CRITICAL",
-      "tag_class": "crit",
-      "date": "2026.11.28",
-      "title": "CVE-2026-138091 — CRITICAL (CVSS 10.0)",
-      "excerpt": "A vulnerability was identified in Tenda AC10U 15.03.06.48. This affects the function TendaTelnet of the file /goform/telnet of the component Web UI. The manipulation leads to missing authentication. The attack is possible to be carried…",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138091"
+      "date": "2026.11.30",
+      "title": "CVE-2026-138362 — CRITICAL (CVSS 10.0)",
+      "excerpt": "A vulnerability was detected in D-Link R18 A1 1.20.B01. Impacted is the function GetDeviceSettings of the component httpd. The manipulation results in stack-based buffer overflow. The attack may be launched remotely. The exploit is now…",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138362"
     }
   ]
 }
