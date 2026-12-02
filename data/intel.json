@@ -1,13 +1,17 @@
 {
-  "generated_at": "2026-12-01T02:45:59+00:00",
-  "generated_date_display": "2026.12.01",
+  "generated_at": "2026-12-02T11:00:16+00:00",
+  "generated_date_display": "2026.12.02",
   "threats_tracked": 94,
   "terminal": {
-    "header_date": "2026.12.01",
+    "header_date": "2026.12.02",
     "lines": [
       {
         "level": "CRIT",
         "text": "2 critical CVEs published"
+      },
+      {
+        "level": "WARN",
+        "text": "4 high-severity advisories"
       },
       {
         "level": "INFO",
@@ -32,7 +36,7 @@
       "num": "02",
       "title": "06:00 Daily Brief",
       "description": "One email. Five minutes. Read with your evening coffee — be ahead of tomorrow. Plain text. No tracking pixels. No marketing.",
-      "today_metric": "Brief sent: 2026.12.01"
+      "today_metric": "Brief sent: 2026.12.02"
     },
     {
       "id": "playbooks",
@@ -92,22 +96,31 @@
       "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
     },
     {
-      "id": "CVE-2026-138361",
+      "id": "CVE-2026-140263",
       "tag": "CRITICAL",
       "tag_class": "crit",
-      "date": "2026.11.30",
-      "title": "CVE-2026-138361 — CRITICAL (CVSS 10.0)",
-      "excerpt": "A security vulnerability has been detected in D-Link R18 1.20.B01. This issue affects the function is_session_valid of the file /bin/httpd of the component DHMAPI. The manipulation of the argument API-AUTH leads to stack-based buffer…",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138361"
+      "date": "2026.12.01",
+      "title": "CVE-2026-140263 — CRITICAL (CVSS 10.0)",
+      "excerpt": "A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1640_B20260528. This affects the function sub_4151C0 of the file cstecgi.cgi of the component shttpd. The manipulation of the argument action leads to missing…",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140263"
     },
     {
-      "id": "CVE-2026-138362",
+      "id": "CVE-2026-141091",
       "tag": "CRITICAL",
       "tag_class": "crit",
-      "date": "2026.11.30",
-      "title": "CVE-2026-138362 — CRITICAL (CVSS 10.0)",
-      "excerpt": "A vulnerability was detected in D-Link R18 A1 1.20.B01. Impacted is the function GetDeviceSettings of the component httpd. The manipulation results in stack-based buffer overflow. The attack may be launched remotely. The exploit is now…",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138362"
+      "date": "2026.12.01",
+      "title": "CVE-2026-141091 — CRITICAL (CVSS 9.3)",
+      "excerpt": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in GiveWP Seamless Donations allows Blind SQL Injection. This issue affects Seamless Donations: from n/a through 5.3.",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141091"
+    },
+    {
+      "id": "CVE-2026-134135",
+      "tag": "ANALYSIS",
+      "tag_class": "warn",
+      "date": "2026.12.01",
+      "title": "CVE-2026-134135 — HIGH (CVSS 8.8)",
+      "excerpt": "Deserialization of untrusted data vulnerability in Apache TinkerPop: gremlin-server, creating the potential for authenticated users to escalate privileges and execute arbitrary code. This issue affects Apache TinkerPop: gremlin-server:…",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134135"
     }
   ]
 }
