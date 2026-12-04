@@ -1,17 +1,21 @@
 {
-  "generated_at": "2026-12-03T15:09:31+00:00",
-  "generated_date_display": "2026.12.03",
-  "threats_tracked": 94,
+  "generated_at": "2026-12-04T21:01:50+00:00",
+  "generated_date_display": "2026.12.04",
+  "threats_tracked": 100,
   "terminal": {
-    "header_date": "2026.12.03",
+    "header_date": "2026.12.04",
     "lines": [
       {
         "level": "CRIT",
-        "text": "4 critical CVEs published"
+        "text": "5 critical CVEs published"
+      },
+      {
+        "level": "CRIT",
+        "text": "3 new KEV entries today"
       },
       {
         "level": "WARN",
-        "text": "15 high-severity advisories"
+        "text": "20 high-severity advisories"
       },
       {
         "level": "INFO",
@@ -19,7 +23,7 @@
       },
       {
         "level": "INFO",
-        "text": "KEV catalog size: 1810"
+        "text": "KEV catalog size: 1814"
       }
     ]
   },
@@ -29,28 +33,28 @@
       "num": "01",
       "title": "Threat Intelligence",
       "description": "Daily roundup of active campaigns, IOCs, and TTPs from open-source and partner feeds — distilled to what your team needs to act on.",
-      "today_metric": "0 new KEV entries today"
+      "today_metric": "3 new KEV entries today"
     },
     {
       "id": "daily_brief",
       "num": "02",
       "title": "06:00 Daily Brief",
       "description": "One email. Five minutes. Read with your evening coffee — be ahead of tomorrow. Plain text. No tracking pixels. No marketing.",
-      "today_metric": "Brief sent: 2026.12.03"
+      "today_metric": "Brief sent: 2026.12.04"
     },
     {
       "id": "playbooks",
       "num": "03",
       "title": "Defensive Playbooks",
       "description": "Weekly deep-dives on detection engineering, incident response, and hardening guides — written for practitioners, by practitioners.",
-      "today_metric": "4 critical-severity playbooks queued"
+      "today_metric": "5 critical-severity playbooks queued"
     },
     {
       "id": "post_mortems",
       "num": "04",
       "title": "Breach Post-Mortems",
       "description": "When something breaks, we tell you why — with timeline, attack chain, and the lessons your security program can apply tomorrow.",
-      "today_metric": "44 active exploits in last 30d"
+      "today_metric": "47 active exploits in last 30d"
     },
     {
       "id": "cve_watch",
@@ -69,58 +73,58 @@
   ],
   "briefings": [
     {
-      "id": "CVE-2026-125160",
+      "id": "CVE-2026-139934",
       "tag": "CRITICAL",
       "tag_class": "crit",
-      "date": "2026.11.30",
-      "title": "CVE-2026-125160: TYPO3 TYPO3 CMS actively exploited",
-      "excerpt": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of…",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160"
+      "date": "2026.12.04",
+      "title": "CVE-2026-139934: Microsoft Azure API Management (APIM) actively exploited",
+      "excerpt": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform…",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934"
     },
     {
-      "id": "CVE-2026-61500",
+      "id": "CVE-2026-80325",
       "tag": "CRITICAL",
       "tag_class": "crit",
-      "date": "2026.11.30",
-      "title": "CVE-2026-61500: Rejetto HTTP File Server (HFS) actively exploited",
-      "excerpt": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from…",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
+      "date": "2026.12.04",
+      "title": "CVE-2026-80325: Ping Identity PingIDM actively exploited",
+      "excerpt": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server.…",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325"
     },
     {
-      "id": "CVE-2026-120705",
+      "id": "CVE-2026-80326",
       "tag": "CRITICAL",
       "tag_class": "crit",
-      "date": "2026.11.27",
-      "title": "CVE-2026-120705: OSGeo GeoServer actively exploited",
-      "excerpt": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP…",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
+      "date": "2026.12.04",
+      "title": "CVE-2026-80326: Ping Identity PingIDM actively exploited",
+      "excerpt": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to…",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326"
     },
     {
-      "id": "CVE-2026-142155",
+      "id": "CVE-2026-133300",
       "tag": "CRITICAL",
       "tag_class": "crit",
-      "date": "2026.12.02",
-      "title": "CVE-2026-142155 — CRITICAL (CVSS 9.8)",
-      "excerpt": "CodeIgniter4 before 4.7.5 has an upload validation bypass: the is_image and mime_in rules accept filenames whose trailing dots conceal a PHP extension, and these rules and ext_in accept a PHP extension before the final image extension.…",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142155"
+      "date": "2026.12.04",
+      "title": "CVE-2026-133300 — CRITICAL (CVSS 10.0)",
+      "excerpt": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133300"
     },
     {
-      "id": "CVE-2026-69178",
+      "id": "CVE-2026-108183",
       "tag": "CRITICAL",
       "tag_class": "crit",
-      "date": "2026.12.02",
-      "title": "CVE-2026-69178 — CRITICAL (CVSS 9.1)",
-      "excerpt": "TastyIgniter is an open-source online ordering, table reservation, and restaurant management system. Prior to version 4.3.1, the Mail templates is vulnerable to SSTI and did not perform validation and sanitization. This issue has been…",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-69178"
+      "date": "2026.12.03",
+      "title": "CVE-2026-108183 — CRITICAL (CVSS 9.8)",
+      "excerpt": "IBM i 7.3, 7.4, 7.5, and 7.6 could allow an unauthenticated remote attacker to execute arbitrary commands in Advanced Job Scheduler for i. By sending specially crafted network requests to the service, a bad actor could exploit this…",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108183"
     },
     {
-      "id": "CVE-2026-69179",
+      "id": "CVE-2026-139934",
       "tag": "CRITICAL",
       "tag_class": "crit",
-      "date": "2026.12.02",
-      "title": "CVE-2026-69179 — CRITICAL (CVSS 9.1)",
-      "excerpt": "TastyIgniter is an open-source online ordering, table reservation, and restaurant management system. Prior to version 4.3.1, the file upload functionality from media manager somehow accepts .htaccess file. This file could be used to allow…",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-69179"
+      "date": "2026.12.04",
+      "title": "CVE-2026-139934 — CRITICAL (CVSS 9.8)",
+      "excerpt": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934"
     }
   ]
 }
