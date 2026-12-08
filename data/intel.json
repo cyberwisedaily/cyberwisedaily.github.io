@@ -1,13 +1,17 @@
 {
-  "generated_at": "2026-12-06T20:45:45+00:00",
-  "generated_date_display": "2026.12.06",
+  "generated_at": "2026-12-08T02:22:49+00:00",
+  "generated_date_display": "2026.12.08",
   "threats_tracked": 96,
   "terminal": {
-    "header_date": "2026.12.06",
+    "header_date": "2026.12.08",
     "lines": [
       {
+        "level": "CRIT",
+        "text": "5 critical CVEs published"
+      },
+      {
         "level": "WARN",
-        "text": "13 high-severity advisories"
+        "text": "11 high-severity advisories"
       },
       {
         "level": "INFO",
@@ -15,7 +19,7 @@
       },
       {
         "level": "INFO",
-        "text": "KEV catalog size: 1814"
+        "text": "KEV catalog size: 1815"
       }
     ]
   },
@@ -32,14 +36,14 @@
       "num": "02",
       "title": "06:00 Daily Brief",
       "description": "One email. Five minutes. Read with your evening coffee — be ahead of tomorrow. Plain text. No tracking pixels. No marketing.",
-      "today_metric": "Brief sent: 2026.12.06"
+      "today_metric": "Brief sent: 2026.12.08"
     },
     {
       "id": "playbooks",
       "num": "03",
       "title": "Defensive Playbooks",
       "description": "Weekly deep-dives on detection engineering, incident response, and hardening guides — written for practitioners, by practitioners.",
-      "today_metric": "0 critical-severity playbooks queued"
+      "today_metric": "5 critical-severity playbooks queued"
     },
     {
       "id": "post_mortems",
@@ -65,6 +69,15 @@
   ],
   "briefings": [
     {
+      "id": "CVE-2026-145693",
+      "tag": "CRITICAL",
+      "tag_class": "crit",
+      "date": "2026.12.07",
+      "title": "CVE-2026-145693: Microsoft Exchange Server actively exploited",
+      "excerpt": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by…",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693"
+    },
+    {
       "id": "CVE-2026-139934",
       "tag": "CRITICAL",
       "tag_class": "crit",
@@ -83,40 +96,31 @@
       "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325"
     },
     {
-      "id": "CVE-2026-80326",
+      "id": "CVE-2026-145858",
       "tag": "CRITICAL",
       "tag_class": "crit",
-      "date": "2026.12.04",
-      "title": "CVE-2026-80326: Ping Identity PingIDM actively exploited",
-      "excerpt": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to…",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326"
+      "date": "2026.12.07",
+      "title": "CVE-2026-145858 — CRITICAL (CVSS 10.0)",
+      "excerpt": "A flaw has been found in Edimax BR-6288ACL 1.12. Affected by this issue is the function mp of the file /goform/mp. Executing a manipulation of the argument command can lead to os command injection. It is possible to launch the attack…",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145858"
     },
     {
-      "id": "CVE-2026-145581",
-      "tag": "ANALYSIS",
-      "tag_class": "warn",
-      "date": "2026.12.06",
-      "title": "CVE-2026-145581 — HIGH (CVSS 8.8)",
-      "excerpt": "Dockhand before 1.0.43 contains a missing authorization vulnerability in the server.js WebSocket terminal handler that allows low-privilege users to bypass the containers:exec permission check. Attackers with any environment role can open…",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145581"
+      "id": "CVE-2026-145861",
+      "tag": "CRITICAL",
+      "tag_class": "crit",
+      "date": "2026.12.07",
+      "title": "CVE-2026-145861 — CRITICAL (CVSS 9.9)",
+      "excerpt": "A vulnerability was determined in Edimax BR-6288ACL 1.12. This issue affects some unknown processing of the file /goform/formWlSiteSurvey5G. This manipulation of the argument ifname causes buffer overflow. The attack may be initiated…",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145861"
     },
     {
-      "id": "CVE-2026-145614",
-      "tag": "ANALYSIS",
-      "tag_class": "warn",
-      "date": "2026.12.06",
-      "title": "CVE-2026-145614 — HIGH (CVSS 8.8)",
-      "excerpt": "MONAI before 1.6.2 contains an arbitrary code execution vulnerability in monai.apps.mmars.load_from_mmar(), which imports and instantiates any callable named by the path and args fields of an untrusted checkpoint's train_conf data without…",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145614"
-    },
-    {
-      "id": "CVE-2026-145609",
-      "tag": "ANALYSIS",
-      "tag_class": "warn",
-      "date": "2026.12.06",
-      "title": "CVE-2026-145609 — HIGH (CVSS 8.3)",
-      "excerpt": "MONAI before 1.6.2 contains an unsafe class loading vulnerability in nnunet_bundle.py that allows attackers to invoke arbitrary callables via an attacker-controlled plans.json network_class_name. Attackers can distribute a malicious…",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145609"
+      "id": "CVE-2026-142118",
+      "tag": "CRITICAL",
+      "tag_class": "crit",
+      "date": "2026.12.07",
+      "title": "CVE-2026-142118 — CRITICAL (CVSS 9.8)",
+      "excerpt": "ONLYOFFICE Workspace versions 12.8.0 and earlier use a shared default key to sign authentication tokens. An unauthenticated remote attacker who knows this key can forge authentication tokens and obtain administrator-level access to the…",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142118"
     }
   ]
 }
