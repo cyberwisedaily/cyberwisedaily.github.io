@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-11T05:59:49+00:00",
-  "generated_date_display": "2026.12.11",
-  "threats_tracked": 96,
+  "generated_at": "2026-12-12T05:58:52+00:00",
+  "generated_date_display": "2026.12.12",
+  "threats_tracked": 97,
   "terminal": {
-    "header_date": "2026.12.11",
+    "header_date": "2026.12.12",
     "lines": [
       {
         "level": "WARN",
-        "text": "11 high-severity advisories"
+        "text": "17 high-severity advisories"
       },
       {
         "level": "INFO",
@@ -15,7 +15,7 @@
       },
       {
         "level": "INFO",
-        "text": "KEV catalog size: 1825"
+        "text": "KEV catalog size: 1826"
       }
     ]
   },
@@ -32,7 +32,7 @@
       "num": "02",
       "title": "06:00 Daily Brief",
       "description": "One email. Five minutes. Read with your evening coffee — be ahead of tomorrow. Plain text. No tracking pixels. No marketing.",
-      "today_metric": "Brief sent: 2026.12.11"
+      "today_metric": "Brief sent: 2026.12.12"
     },
     {
       "id": "playbooks",
@@ -46,7 +46,7 @@
       "num": "04",
       "title": "Breach Post-Mortems",
       "description": "When something breaks, we tell you why — with timeline, attack chain, and the lessons your security program can apply tomorrow.",
-      "today_metric": "46 active exploits in last 30d"
+      "today_metric": "47 active exploits in last 30d"
     },
     {
       "id": "cve_watch",
@@ -64,6 +64,15 @@
     }
   ],
   "briefings": [
+    {
+      "id": "CVE-2026-140097",
+      "tag": "CRITICAL",
+      "tag_class": "crit",
+      "date": "2026.12.11",
+      "title": "CVE-2026-140097: Vite Vite actively exploited",
+      "excerpt": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary…",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
+    },
     {
       "id": "CVE-2026-136858",
       "tag": "CRITICAL",
@@ -83,40 +92,31 @@
       "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
     },
     {
-      "id": "CVE-2026-0342",
-      "tag": "CRITICAL",
-      "tag_class": "crit",
-      "date": "2026.12.10",
-      "title": "CVE-2026-0342: Palo Alto Networks PAN-OS actively exploited",
-      "excerpt": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected…",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342"
-    },
-    {
-      "id": "CVE-2026-105000",
+      "id": "CVE-2026-110538",
       "tag": "ANALYSIS",
       "tag_class": "warn",
-      "date": "2026.12.10",
-      "title": "CVE-2026-105000 — HIGH (CVSS 8.1)",
-      "excerpt": "The Mine CloudVod plugin for WordPress is vulnerable to Authentication Bypass in all versions up to, and including, 2.6.5 via the `mcv_login` function. This is due to the SMS verification-code check being wrapped in a conditional block…",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105000"
+      "date": "2026.12.11",
+      "title": "CVE-2026-110538 — HIGH (CVSS 8.8)",
+      "excerpt": "A **missing authorization check** flaw has been found in the extended_base_callback() function in extended_dn_in.c of the AD LDAP directory module in the **Samba** package. The directory resolves a WKGUID name by reading…",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110538"
     },
     {
-      "id": "CVE-2026-137720",
+      "id": "CVE-2026-119082",
       "tag": "ANALYSIS",
       "tag_class": "warn",
-      "date": "2026.12.10",
-      "title": "CVE-2026-137720 — HIGH (CVSS 8.1)",
-      "excerpt": "The WCPOS WordPress plugin before 1.11.1 does not restrict the host of the redirect destination used by its POS login page, so it sends the logged-in user's API access tokens to an attacker-controlled site, allowing unauthenticated…",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137720"
+      "date": "2026.12.11",
+      "title": "CVE-2026-119082 — HIGH (CVSS 8.1)",
+      "excerpt": "The OTP Authenticator plugin for WordPress is vulnerable to Authentication Bypass in versions up to, and including, 1.1 This is due to the plugin's passwordless-login API handler returning the generated one-time password inside the JSON…",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119082"
     },
     {
-      "id": "CVE-2026-137778",
+      "id": "CVE-2026-143798",
       "tag": "ANALYSIS",
       "tag_class": "warn",
-      "date": "2026.12.10",
-      "title": "CVE-2026-137778 — HIGH (CVSS 7.5)",
-      "excerpt": "The WCPOS WordPress plugin before 2.0.6 does not prevent unauthenticated users from consuming the single-use verification token it exposes while it registers with its Cloud Print relay, allowing them to make the site's relay registration…",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137778"
+      "date": "2026.12.11",
+      "title": "CVE-2026-143798 — HIGH (CVSS 7.8)",
+      "excerpt": "KV STUDIO and KV REPLAY VIEWER contain a use-after-free vulnerability. Opening a specially crafted file may lead to information exposure or arbitrary code execution on the affected product.",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143798"
     }
   ]
 }
