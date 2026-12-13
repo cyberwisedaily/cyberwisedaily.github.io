@@ -1,13 +1,17 @@
 {
-  "generated_at": "2026-12-12T05:58:52+00:00",
-  "generated_date_display": "2026.12.12",
+  "generated_at": "2026-12-13T04:44:19+00:00",
+  "generated_date_display": "2026.12.13",
   "threats_tracked": 97,
   "terminal": {
-    "header_date": "2026.12.12",
+    "header_date": "2026.12.13",
     "lines": [
       {
+        "level": "CRIT",
+        "text": "1 critical CVE published"
+      },
+      {
         "level": "WARN",
-        "text": "17 high-severity advisories"
+        "text": "12 high-severity advisories"
       },
       {
         "level": "INFO",
@@ -32,14 +36,14 @@
       "num": "02",
       "title": "06:00 Daily Brief",
       "description": "One email. Five minutes. Read with your evening coffee — be ahead of tomorrow. Plain text. No tracking pixels. No marketing.",
-      "today_metric": "Brief sent: 2026.12.12"
+      "today_metric": "Brief sent: 2026.12.13"
     },
     {
       "id": "playbooks",
       "num": "03",
       "title": "Defensive Playbooks",
       "description": "Weekly deep-dives on detection engineering, incident response, and hardening guides — written for practitioners, by practitioners.",
-      "today_metric": "0 critical-severity playbooks queued"
+      "today_metric": "1 critical-severity playbook queued"
     },
     {
       "id": "post_mortems",
@@ -92,31 +96,31 @@
       "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
     },
     {
-      "id": "CVE-2026-110538",
-      "tag": "ANALYSIS",
-      "tag_class": "warn",
-      "date": "2026.12.11",
-      "title": "CVE-2026-110538 — HIGH (CVSS 8.8)",
-      "excerpt": "A **missing authorization check** flaw has been found in the extended_base_callback() function in extended_dn_in.c of the AD LDAP directory module in the **Samba** package. The directory resolves a WKGUID name by reading…",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110538"
+      "id": "CVE-2025-8387",
+      "tag": "CRITICAL",
+      "tag_class": "crit",
+      "date": "2026.12.12",
+      "title": "CVE-2025-8387 — CRITICAL (CVSS 9.8)",
+      "excerpt": "The Zombify plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in the zf_createFileFromChunks function in all versions up to, and including, 1.7.5. This makes it possible for unauthenticated…",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-8387"
     },
     {
-      "id": "CVE-2026-119082",
+      "id": "CVE-2026-149593",
       "tag": "ANALYSIS",
       "tag_class": "warn",
-      "date": "2026.12.11",
-      "title": "CVE-2026-119082 — HIGH (CVSS 8.1)",
-      "excerpt": "The OTP Authenticator plugin for WordPress is vulnerable to Authentication Bypass in versions up to, and including, 1.1 This is due to the plugin's passwordless-login API handler returning the generated one-time password inside the JSON…",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119082"
+      "date": "2026.12.12",
+      "title": "CVE-2026-149593 — HIGH (CVSS 7.5)",
+      "excerpt": "The Location Weather – WordPress Weather Forecast, Air Quality & Weather Widget plugin for WordPress is vulnerable to Local File Inclusion in all versions up to, and including, 3.1.2 via the 'attributes[blockName]' parameter parameter.…",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149593"
     },
     {
-      "id": "CVE-2026-143798",
+      "id": "CVE-2026-150287",
       "tag": "ANALYSIS",
       "tag_class": "warn",
-      "date": "2026.12.11",
-      "title": "CVE-2026-143798 — HIGH (CVSS 7.8)",
-      "excerpt": "KV STUDIO and KV REPLAY VIEWER contain a use-after-free vulnerability. Opening a specially crafted file may lead to information exposure or arbitrary code execution on the affected product.",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143798"
+      "date": "2026.12.12",
+      "title": "CVE-2026-150287 — HIGH (CVSS 7.5)",
+      "excerpt": "A vulnerability was detected in Imou LC-TA4D 3.010.0000000.1.R.250704. Affected by this issue is some unknown functionality of the component RTSP OPTIONS Header Handler. The manipulation results in resource consumption. The attack can be…",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150287"
     }
   ]
 }
