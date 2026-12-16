@@ -1,13 +1,21 @@
 {
-  "generated_at": "2026-12-16T06:00:54+00:00",
+  "generated_at": "2026-12-16T21:16:31+00:00",
   "generated_date_display": "2026.12.16",
-  "threats_tracked": 97,
+  "threats_tracked": 141,
   "terminal": {
     "header_date": "2026.12.16",
     "lines": [
       {
+        "level": "CRIT",
+        "text": "12 critical CVEs published"
+      },
+      {
+        "level": "CRIT",
+        "text": "22 new KEV entries today"
+      },
+      {
         "level": "WARN",
-        "text": "12 high-severity advisories"
+        "text": "32 high-severity advisories"
       },
       {
         "level": "INFO",
@@ -15,7 +23,7 @@
       },
       {
         "level": "INFO",
-        "text": "KEV catalog size: 1828"
+        "text": "KEV catalog size: 1850"
       }
     ]
   },
@@ -25,7 +33,7 @@
       "num": "01",
       "title": "Threat Intelligence",
       "description": "Daily roundup of active campaigns, IOCs, and TTPs from open-source and partner feeds — distilled to what your team needs to act on.",
-      "today_metric": "0 new KEV entries today"
+      "today_metric": "22 new KEV entries today"
     },
     {
       "id": "daily_brief",
@@ -39,14 +47,14 @@
       "num": "03",
       "title": "Defensive Playbooks",
       "description": "Weekly deep-dives on detection engineering, incident response, and hardening guides — written for practitioners, by practitioners.",
-      "today_metric": "0 critical-severity playbooks queued"
+      "today_metric": "12 critical-severity playbooks queued"
     },
     {
       "id": "post_mortems",
       "num": "04",
       "title": "Breach Post-Mortems",
       "description": "When something breaks, we tell you why — with timeline, attack chain, and the lessons your security program can apply tomorrow.",
-      "today_metric": "47 active exploits in last 30d"
+      "today_metric": "69 active exploits in last 30d"
     },
     {
       "id": "cve_watch",
@@ -65,58 +73,58 @@
   ],
   "briefings": [
     {
-      "id": "CVE-2026-142119",
+      "id": "CVE-2022-32793",
+      "tag": "CRITICAL",
+      "tag_class": "crit",
+      "date": "2026.12.16",
+      "title": "CVE-2022-32793: Apple Multiple Products actively exploited",
+      "excerpt": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793"
+    },
+    {
+      "id": "CVE-2022-26771",
+      "tag": "CRITICAL",
+      "tag_class": "crit",
+      "date": "2026.12.16",
+      "title": "CVE-2022-26771: Apple Multiple Products actively exploited",
+      "excerpt": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as…",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771"
+    },
+    {
+      "id": "CVE-2024-3157",
+      "tag": "CRITICAL",
+      "tag_class": "crit",
+      "date": "2026.12.16",
+      "title": "CVE-2024-3157: Google Chromium actively exploited",
+      "excerpt": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI…",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157"
+    },
+    {
+      "id": "CVE-2026-127430",
       "tag": "CRITICAL",
       "tag_class": "crit",
       "date": "2026.12.15",
-      "title": "CVE-2026-142119: ONLYOFFICE Workspace actively exploited",
-      "excerpt": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data,…",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119"
+      "title": "CVE-2026-127430 — CRITICAL (CVSS 9.9)",
+      "excerpt": "Vulnerability in the Service Delivery Platform product of Oracle Fusion Middleware (component: Messaging Enabler). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.0.0. Easily exploitable vulnerability allows low privileged…",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127430"
     },
     {
-      "id": "CVE-2026-123903",
+      "id": "CVE-2026-127470",
       "tag": "CRITICAL",
       "tag_class": "crit",
       "date": "2026.12.15",
-      "title": "CVE-2026-123903: Broadcom VMware vCenter Server actively exploited",
-      "excerpt": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass…",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903"
+      "title": "CVE-2026-127470 — CRITICAL (CVSS 9.9)",
+      "excerpt": "Vulnerability in the Oracle Forms product of Oracle Fusion Middleware (component: Forms Services, C/S, Charmode). Supported versions that are affected are 12.2.1.19.0 and 14.1.2.0.0. Easily exploitable vulnerability allows low privileged…",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127470"
     },
     {
-      "id": "CVE-2026-140097",
+      "id": "CVE-2023-54427",
       "tag": "CRITICAL",
       "tag_class": "crit",
-      "date": "2026.12.11",
-      "title": "CVE-2026-140097: Vite Vite actively exploited",
-      "excerpt": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary…",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
-    },
-    {
-      "id": "CVE-2026-149544",
-      "tag": "ANALYSIS",
-      "tag_class": "warn",
       "date": "2026.12.15",
-      "title": "CVE-2026-149544 — HIGH (CVSS 8.8)",
-      "excerpt": "The Master Addons for Elementor – Elementor Addons, Widgets, Mega Menu Builder, Popup Builder, Widget Builder & Template Kits plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 3.2.8 via the…",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149544"
-    },
-    {
-      "id": "CVE-2026-149698",
-      "tag": "ANALYSIS",
-      "tag_class": "warn",
-      "date": "2026.12.15",
-      "title": "CVE-2026-149698 — HIGH (CVSS 8.8)",
-      "excerpt": "The Post Type Transfer plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 1.7 via deserialization of untrusted input . This makes it possible for authenticated attackers, with…",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149698"
-    },
-    {
-      "id": "CVE-2026-137717",
-      "tag": "ANALYSIS",
-      "tag_class": "warn",
-      "date": "2026.12.15",
-      "title": "CVE-2026-137717 — HIGH (CVSS 8.6)",
-      "excerpt": "In MIT krb5 (aka Kerberos 5) 1.10 through 1.22.x before 1.22.4, an unauthenticated attacker can crash the KDC by exhausting its stack, by using many padata elements in an AS-REQ.",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137717"
+      "title": "CVE-2023-54427 — CRITICAL (CVSS 9.8)",
+      "excerpt": "One-api through 0.6.11-preview.7 contains a use of default credentials vulnerability that allows unauthenticated remote attackers to log in as root because CreateRootAccountIfNeed() sets the fixed password 123456. Attackers can…",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2023-54427"
     }
   ]
 }
