@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-17T17:58:33+00:00",
-  "generated_date_display": "2026.12.17",
-  "threats_tracked": 119,
+  "generated_at": "2026-12-18T17:46:12+00:00",
+  "generated_date_display": "2026.12.18",
+  "threats_tracked": 121,
   "terminal": {
-    "header_date": "2026.12.17",
+    "header_date": "2026.12.18",
     "lines": [
       {
         "level": "CRIT",
-        "text": "2 critical CVEs published"
+        "text": "1 critical CVE published"
       },
       {
         "level": "WARN",
-        "text": "9 high-severity advisories"
+        "text": "33 high-severity advisories"
       },
       {
         "level": "INFO",
@@ -19,7 +19,7 @@
       },
       {
         "level": "INFO",
-        "text": "KEV catalog size: 1850"
+        "text": "KEV catalog size: 1853"
       }
     ]
   },
@@ -36,21 +36,21 @@
       "num": "02",
       "title": "06:00 Daily Brief",
       "description": "One email. Five minutes. Read with your evening coffee — be ahead of tomorrow. Plain text. No tracking pixels. No marketing.",
-      "today_metric": "Brief sent: 2026.12.17"
+      "today_metric": "Brief sent: 2026.12.18"
     },
     {
       "id": "playbooks",
       "num": "03",
       "title": "Defensive Playbooks",
       "description": "Weekly deep-dives on detection engineering, incident response, and hardening guides — written for practitioners, by practitioners.",
-      "today_metric": "2 critical-severity playbooks queued"
+      "today_metric": "1 critical-severity playbook queued"
     },
     {
       "id": "post_mortems",
       "num": "04",
       "title": "Breach Post-Mortems",
       "description": "When something breaks, we tell you why — with timeline, attack chain, and the lessons your security program can apply tomorrow.",
-      "today_metric": "69 active exploits in last 30d"
+      "today_metric": "71 active exploits in last 30d"
     },
     {
       "id": "cve_watch",
@@ -69,58 +69,58 @@
   ],
   "briefings": [
     {
-      "id": "CVE-2022-32793",
+      "id": "CVE-2026-151754",
       "tag": "CRITICAL",
       "tag_class": "crit",
-      "date": "2026.12.16",
-      "title": "CVE-2022-32793: Apple Multiple Products actively exploited",
-      "excerpt": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793"
+      "date": "2026.12.17",
+      "title": "CVE-2026-151754: Barracuda Networks Email Security Gateway (ESG) actively exploited",
+      "excerpt": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands.…",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754"
     },
     {
-      "id": "CVE-2022-26771",
+      "id": "CVE-2026-154269",
       "tag": "CRITICAL",
       "tag_class": "crit",
-      "date": "2026.12.16",
-      "title": "CVE-2022-26771: Apple Multiple Products actively exploited",
-      "excerpt": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as…",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771"
+      "date": "2026.12.17",
+      "title": "CVE-2026-154269: Drupal Core actively exploited",
+      "excerpt": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit…",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
     },
     {
-      "id": "CVE-2024-3157",
+      "id": "CVE-2026-133146",
       "tag": "CRITICAL",
       "tag_class": "crit",
-      "date": "2026.12.16",
-      "title": "CVE-2024-3157: Google Chromium actively exploited",
-      "excerpt": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI…",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157"
+      "date": "2026.12.17",
+      "title": "CVE-2026-133146: Ping Identity PingAM actively exploited",
+      "excerpt": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The…",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
     },
     {
-      "id": "CVE-2026-154140",
+      "id": "CVE-2026-103947",
       "tag": "CRITICAL",
       "tag_class": "crit",
-      "date": "2026.12.16",
-      "title": "CVE-2026-154140 — CRITICAL (CVSS 9.8)",
-      "excerpt": "A security flaw has been discovered in Tenda AC18 15.03.05.05. This affects the function formGetPortStatus of the file /bin/httpd. The manipulation of the argument wan.ipv6.en results in stack-based buffer overflow. It is possible to…",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154140"
+      "date": "2026.12.17",
+      "title": "CVE-2026-103947 — CRITICAL (CVSS 9.1)",
+      "excerpt": "Nessus versions prior to 10.12.5 do not sufficiently verify the integrity of plugin archives obtained through the plugin update channel. An attacker able to supply or alter the downloaded archive could cause unverified plugin content to…",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103947"
     },
     {
-      "id": "CVE-2026-154139",
-      "tag": "CRITICAL",
-      "tag_class": "crit",
-      "date": "2026.12.16",
-      "title": "CVE-2026-154139 — CRITICAL (CVSS 9.6)",
-      "excerpt": "A vulnerability was identified in Tenda AC6 15.03.05.16. The impacted element is the function R7WebsSecurityHandler of the file /goform/ate of the component ATE Service. The manipulation leads to os command injection. The exploit is…",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154139"
-    },
-    {
-      "id": "CVE-2026-154365",
+      "id": "CVE-2026-128863",
       "tag": "ANALYSIS",
       "tag_class": "warn",
-      "date": "2026.12.16",
-      "title": "CVE-2026-154365 — HIGH (CVSS 8.8)",
-      "excerpt": "Many Notes before 0.19.0 contains an improper authentication vulnerability in OAuthController::store() that links OAuth identities to existing accounts by matching only email addresses. Attackers controlling an identity provider account…",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154365"
+      "date": "2026.12.17",
+      "title": "CVE-2026-128863 — HIGH (CVSS 8.8)",
+      "excerpt": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code due to improper control of generation of code.",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128863"
+    },
+    {
+      "id": "CVE-2026-132158",
+      "tag": "ANALYSIS",
+      "tag_class": "warn",
+      "date": "2026.12.17",
+      "title": "CVE-2026-132158 — HIGH (CVSS 8.8)",
+      "excerpt": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in an OS command.",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132158"
     }
   ]
 }
