@@ -1,17 +1,13 @@
 {
-  "generated_at": "2026-12-19T17:12:59+00:00",
-  "generated_date_display": "2026.12.19",
-  "threats_tracked": 125,
+  "generated_at": "2026-12-20T17:25:40+00:00",
+  "generated_date_display": "2026.12.20",
+  "threats_tracked": 75,
   "terminal": {
-    "header_date": "2026.12.19",
+    "header_date": "2026.12.20",
     "lines": [
       {
-        "level": "WARN",
-        "text": "25 high-severity advisories"
-      },
-      {
         "level": "INFO",
-        "text": "50 CVEs ingested in 24h"
+        "text": "0 CVEs ingested in 24h"
       },
       {
         "level": "INFO",
@@ -32,7 +28,7 @@
       "num": "02",
       "title": "06:00 Daily Brief",
       "description": "One email. Five minutes. Read with your evening coffee — be ahead of tomorrow. Plain text. No tracking pixels. No marketing.",
-      "today_metric": "Brief sent: 2026.12.19"
+      "today_metric": "Brief sent: 2026.12.20"
     },
     {
       "id": "playbooks",
@@ -53,7 +49,7 @@
       "num": "05",
       "title": "Vendor & CVE Watch",
       "description": "Track patches and advisories from major vendors. Critical CVEs flagged with exploitability context — not just CVSS scores.",
-      "today_metric": "50 new CVEs in last 24h"
+      "today_metric": "0 new CVEs in last 24h"
     },
     {
       "id": "career",
@@ -90,33 +86,6 @@
       "title": "CVE-2026-146888: Mitel MiCollab actively exploited",
       "excerpt": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of…",
       "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
-    },
-    {
-      "id": "CVE-2026-152748",
-      "tag": "ANALYSIS",
-      "tag_class": "warn",
-      "date": "2026.12.18",
-      "title": "CVE-2026-152748 — HIGH (CVSS 8.8)",
-      "excerpt": "In JetBrains IntelliJ Platform before 2026.2.7, 2026.3.2 unauthorized plugin repository configuration was possible from a Remote Development backend",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152748"
-    },
-    {
-      "id": "CVE-2026-151697",
-      "tag": "ANALYSIS",
-      "tag_class": "warn",
-      "date": "2026.12.18",
-      "title": "CVE-2026-151697 — HIGH (CVSS 8.8)",
-      "excerpt": "A flaw was found in the Ansible Automation Platform (AAP) gateway. When an existing deployment is upgraded in place to AAP 2.6 or 2.7, the migration step that imports organization- and team-scoped role assignments does not record the…",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151697"
-    },
-    {
-      "id": "CVE-2026-85752",
-      "tag": "ANALYSIS",
-      "tag_class": "warn",
-      "date": "2026.12.18",
-      "title": "CVE-2026-85752 — HIGH (CVSS 8.8)",
-      "excerpt": "Appcircle Git Clone component clones a Git repository to the build agent with the given arguments. Versions prior to 1.1.2 interpolate branch and tag values into a shell command string. An attacker who can control a repository ref used by…",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85752"
     }
   ]
 }
