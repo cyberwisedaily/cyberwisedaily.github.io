@@ -1,21 +1,17 @@
 {
-  "generated_at": "2026-12-28T22:48:12+00:00",
-  "generated_date_display": "2026.12.28",
-  "threats_tracked": 115,
+  "generated_at": "2026-12-29T20:13:51+00:00",
+  "generated_date_display": "2026.12.29",
+  "threats_tracked": 120,
   "terminal": {
-    "header_date": "2026.12.28",
+    "header_date": "2026.12.29",
     "lines": [
       {
         "level": "CRIT",
-        "text": "5 critical CVEs published"
-      },
-      {
-        "level": "CRIT",
-        "text": "3 new KEV entries today"
+        "text": "4 new KEV entries today"
       },
       {
         "level": "WARN",
-        "text": "17 high-severity advisories"
+        "text": "5 high-severity advisories"
       },
       {
         "level": "INFO",
@@ -23,7 +19,7 @@
       },
       {
         "level": "INFO",
-        "text": "KEV catalog size: 1870"
+        "text": "KEV catalog size: 1874"
       }
     ]
   },
@@ -33,28 +29,28 @@
       "num": "01",
       "title": "Threat Intelligence",
       "description": "Daily roundup of active campaigns, IOCs, and TTPs from open-source and partner feeds — distilled to what your team needs to act on.",
-      "today_metric": "3 new KEV entries today"
+      "today_metric": "4 new KEV entries today"
     },
     {
       "id": "daily_brief",
       "num": "02",
       "title": "06:00 Daily Brief",
       "description": "One email. Five minutes. Read with your evening coffee — be ahead of tomorrow. Plain text. No tracking pixels. No marketing.",
-      "today_metric": "Brief sent: 2026.12.28"
+      "today_metric": "Brief sent: 2026.12.29"
     },
     {
       "id": "playbooks",
       "num": "03",
       "title": "Defensive Playbooks",
       "description": "Weekly deep-dives on detection engineering, incident response, and hardening guides — written for practitioners, by practitioners.",
-      "today_metric": "5 critical-severity playbooks queued"
+      "today_metric": "0 critical-severity playbooks queued"
     },
     {
       "id": "post_mortems",
       "num": "04",
       "title": "Breach Post-Mortems",
       "description": "When something breaks, we tell you why — with timeline, attack chain, and the lessons your security program can apply tomorrow.",
-      "today_metric": "62 active exploits in last 30d"
+      "today_metric": "66 active exploits in last 30d"
     },
     {
       "id": "cve_watch",
@@ -73,58 +69,58 @@
   ],
   "briefings": [
     {
-      "id": "CVE-2026-152654",
+      "id": "CVE-2026-161211",
       "tag": "CRITICAL",
       "tag_class": "crit",
-      "date": "2026.12.28",
-      "title": "CVE-2026-152654: SonicWall SMA1000 Appliances actively exploited",
-      "excerpt": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management…",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654"
+      "date": "2026.12.29",
+      "title": "CVE-2026-161211: Validator Nu.Validator actively exploited",
+      "excerpt": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can…",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211"
     },
     {
-      "id": "CVE-2026-139968",
+      "id": "CVE-2026-52728",
       "tag": "CRITICAL",
       "tag_class": "crit",
-      "date": "2026.12.28",
-      "title": "CVE-2026-139968: Six Apart Movable Type actively exploited",
-      "excerpt": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968"
+      "date": "2026.12.29",
+      "title": "CVE-2026-52728: pluginsGLPI GenericObject actively exploited",
+      "excerpt": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code…",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728"
     },
     {
-      "id": "CVE-2026-155261",
+      "id": "CVE-2020-15175",
       "tag": "CRITICAL",
       "tag_class": "crit",
-      "date": "2026.12.28",
-      "title": "CVE-2026-155261: Rocket Software Rocket Terminal Emulator actively exploited",
-      "excerpt": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application…",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261"
+      "date": "2026.12.29",
+      "title": "CVE-2020-15175: GLPI Project / Teclib GLPI actively exploited",
+      "excerpt": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess…",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175"
     },
     {
-      "id": "CVE-2026-160325",
-      "tag": "CRITICAL",
-      "tag_class": "crit",
-      "date": "2026.12.27",
-      "title": "CVE-2026-160325 — CRITICAL (CVSS 9.9)",
-      "excerpt": "A vulnerability was identified in Easypanel up to 2.32.0. This issue affects the function services.wordpress.activatePlugin/services.wordpress.createUser/services.wordpress.optionAdd/services.wordpress.installPlugin of the component tRPC…",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160325"
+      "id": "CVE-2026-120029",
+      "tag": "ANALYSIS",
+      "tag_class": "warn",
+      "date": "2026.12.28",
+      "title": "CVE-2026-120029 — HIGH (CVSS 8.8)",
+      "excerpt": "The k_pipe_init() system call verifier z_vrfy_k_pipe_init() in kernel/pipe.c checks only that the calling thread can write the supplied buffer. It does not limit buffer_size to RING_BUFFER_MAX_SIZE. The value goes to ring_buf_init(),…",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120029"
     },
     {
-      "id": "CVE-2026-160464",
-      "tag": "CRITICAL",
-      "tag_class": "crit",
+      "id": "CVE-2026-120030",
+      "tag": "ANALYSIS",
+      "tag_class": "warn",
       "date": "2026.12.28",
-      "title": "CVE-2026-160464 — CRITICAL (CVSS 9.9)",
-      "excerpt": "A security flaw has been discovered in GL.iNet AR150, SF1200, S1300 and USB150 3.216/3.218. Impacted is an unknown function of the file /api/internet/ping of the component Ping/Traceroute. Performing a manipulation of the argument…",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160464"
+      "title": "CVE-2026-120030 — HIGH (CVSS 7.8)",
+      "excerpt": "On arm64, private_map() in arch/arm64/core/mmu.c builds a memory domain's private mapping for a memory partition (arch_mem_domain_partition_add()) or a user thread stack (map_thread_stack()). It creates a fresh valid, access-flagged,…",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120030"
     },
     {
-      "id": "CVE-2026-138599",
-      "tag": "CRITICAL",
-      "tag_class": "crit",
+      "id": "CVE-2026-160785",
+      "tag": "ANALYSIS",
+      "tag_class": "warn",
       "date": "2026.12.28",
-      "title": "CVE-2026-138599 — CRITICAL (CVSS 9.8)",
-      "excerpt": "Pexip Infinity before 41.2, plus 42.0, is affected by improper input validation that allows a remote attacker to execute code remotely as an unprivileged user on a Pexip Infinity Conferencing Node.",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138599"
+      "title": "CVE-2026-160785 — HIGH (CVSS 7.5)",
+      "excerpt": "DStarRepeater prior to commit 0a6760d contains an infinite loop vulnerability in the repeater threads' network frame processing and in CSplitController::processAMBE(), where CRepeaterProtocolHandler::readData() and…",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160785"
     }
   ]
 }
